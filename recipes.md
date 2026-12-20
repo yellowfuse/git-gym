@@ -1,3 +1,7 @@
 ## Pancakes
 Serves 4
 - flour, milk, eggs
+
+## Pasta
+Serves 4
+- pasta, tomato sauce, minced meat, grated cheese
