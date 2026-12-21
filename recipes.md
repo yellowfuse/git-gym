@@ -13,6 +13,3 @@ Serves 4
 ## Salad
 Serves 4
 - Lettuce, tomatoes, mayonaise
-
-## More nonsense
-sjldfhsdjlkhfkdsj
