@@ -10,5 +10,9 @@ Serves 4
 Serves 4
 - Rice, chicken, curry spices, coconut milk
 
+## Salad
+Serves 4
+- Lettuce, tomatoes, mayonaise
+
 ## More nonsense
 sjldfhsdjlkhfkdsj
