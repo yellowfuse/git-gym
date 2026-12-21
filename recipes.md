@@ -1,4 +1,4 @@
-## Pancakes
+## Fluffy Pancakes
 Serves 4
 - flour, milk, eggs
 
