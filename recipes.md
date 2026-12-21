@@ -1,4 +1,4 @@
-## Pancakes
+## Fluffy Pancakes
 Serves 4
 - flour, milk, eggs
 
@@ -9,6 +9,10 @@ Serves 4
 ## Chicken Curry
 Serves 4
 - Rice, chicken, curry spices, coconut milk
+
+## Salad
+Serves 4
+- Lettuce, tomatoes, mayonaise
 
 ## More nonsense
 sjldfhsdjlkhfkdsj
