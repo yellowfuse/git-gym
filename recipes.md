@@ -9,6 +9,3 @@ Serves 4
 ## Chicken Curry
 Serves 4
 - Rice, chicken, curry spices, coconut milk
-
-## More stuff
-- skdjflkdsj
